@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arabian Mandi Hotel - Coimbatore</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #8B4513;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #654321;
+            padding: 0.5rem;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1351&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+        .menu-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .menu-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .menu-card:hover {
+            transform: translateY(-5px);
+        }
+        .menu-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .menu-card-content {
+            padding: 1.5rem;
+        }
+        .price {
+            color: #8B4513;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+        }
+        footer {
+            background-color: #654321;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Arabian Mandi Hotel</h1>
+        <p>Arabiya Main Road, Coimbatore</p>
+        <p>Open Daily: 12PM - 12AM</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <section id="home" class="hero">
+        <div>
+            <h2>Authentic Arabian Mandi</h2>
+            <p>Experience the rich flavors of traditional Yemeni cuisine</p>
+        </div>
+    </section>
+    
+    <div class="container">
+        <section id="menu">
+            <h2>Our Mandi Varieties</h2>
+            <div class="menu-section">
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1594212699903-e110a21176b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Chicken Mandi">
+                    <div class="menu-card-content">
+                        <h3>Chicken Mandi</h3>
+                        <p>Tender chicken cooked with aromatic spices and served with fragrant basmati rice.</p>
+                        <p class="price">₹299</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Lamb Mandi">
+                    <div class="menu-card-content">
+                        <h3>Lamb Mandi</h3>
+                        <p>Slow-cooked lamb with traditional Yemeni spices and perfectly steamed rice.</p>
+                        <p class="price">₹499</p>
+                    </div>
+                </div>
+                
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Vegetable Mandi">
+                    <div class="menu-card-content">
+                        <h3>Vegetable Mandi</h3>
+                        <p>Assorted vegetables cooked in aromatic broth with basmati rice.</p>
+                        <p class="price">₹249</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="about">
+            <h2>About Arabian Mandi Hotel</h2>
+            <p>Located on Arabiya Main Road in Coimbatore, Arabian Mandi Hotel brings you the authentic taste of Yemeni cuisine. Our traditional Mandi is prepared using time-honored recipes and the finest ingredients to give you a truly Arabian dining experience.</p>
+            <p>Whether you're craving our signature Chicken Mandi, premium Lamb Mandi, or our delicious Vegetable Mandi, we have something for everyone. All our dishes are prepared fresh daily and served with warm Arabian hospitality.</p>
+        </section>
+        
+        <section id="contact">
+            <h2>Visit Us</h2>
+            <p><strong>Address:</strong> Arabiya Main Road, Coimbatore</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Hours:</strong> 12:00 PM to 12:00 AM (Daily)</p>
+            <p><strong>Email:</strong> info@arabianmandi.com</p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 Arabian Mandi Hotel. All rights reserved.</p>
+    </footer>
+</body>
+</html>
